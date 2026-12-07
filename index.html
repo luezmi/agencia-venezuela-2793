@@ -3027,8 +3027,9 @@
   f.setAttribute("allowfullscreen",""); f.setAttribute("referrerpolicy","strict-origin-when-cross-origin");
   f.title="En vivo"; f.style.cssText="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:inherit";
   var wrap=a.parentNode; if(getComputedStyle(wrap).position==="static") wrap.style.position="relative";
-  function upd(){var c=id(a.href); if(c){var u="https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0"; if(f.src!==u) f.src=u;}}
-  upd(); a.style.visibility="hidden"; wrap.appendChild(f);
+  var NOEMB={"UCsPzTlRn9qGmD35YgSi87ng":1};
+  function upd(){var c=id(a.href); if(!c) return; if(NOEMB[c]){f.style.display="none"; f.removeAttribute("src"); a.style.visibility="visible"; return;} f.style.display=""; a.style.visibility="hidden"; var u="https://www.youtube.com/embed/live_stream?channel="+c+"&autoplay=0"; if(f.src!==u) f.src=u;}
+  wrap.appendChild(f); upd();
   new MutationObserver(upd).observe(a,{attributes:true,attributeFilter:["href"]});
 })();
 </script>
