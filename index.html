@@ -5385,7 +5385,7 @@ tick();dots();getLV();setInterval(function(){tick();dots();},30000);setInterval(
         img.onerror = null; img.src = "cartel_vacio.jpg";
         if (!fechaTxt) {
           fechaTxt = document.createElement("div"); fechaTxt.className = "x-qlive__fecha"; fechaTxt.setAttribute("aria-hidden", "true");
-          fechaTxt.style.cssText = "position:absolute;left:" + (735 / W * 100) + "%;top:" + (33 / H * 100) + "%;height:" + (56 / H * 100) + "%;display:flex;align-items:center;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:#f4debe;text-shadow:2px 2px 2px rgba(70,0,0,.65);pointer-events:none;z-index:3;white-space:nowrap";
+          fechaTxt.style.cssText = "position:absolute;left:" + (747 / W * 100) + "%;top:" + (33 / H * 100) + "%;height:" + (56 / H * 100) + "%;display:flex;align-items:center;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;color:#f4debe;text-shadow:2px 2px 2px rgba(70,0,0,.65);pointer-events:none;z-index:3;white-space:nowrap";
           var fit2 = function () { fechaTxt.style.fontSize = (sign.clientWidth * 0.0305) + "px"; };
           fit2(); window.addEventListener("resize", fit2); sign.appendChild(fechaTxt);
           var past0 = document.getElementById("q-past"); fechaTxt.hidden = !!(past0 && !past0.hidden);
