@@ -98,7 +98,10 @@
       .x-ticker { background-color: #0B2F4A; }
       .x-ticker__track span { color: #FFF3C4; }
       html.x-auto *, html.x-auto *::before, html.x-auto *::after { animation: none !important; transition: none !important; }
-      .main > .section:not(#turfito), .foot { background-color: var(--fill-primary-on); }
+      .main > .section:not(#turfito), .foot { background-color: var(--fill-primary-on); background-image: none; }
+      :root[data-theme="dark"] .main > .section:not(#turfito), :root[data-theme="dark"] .foot, :root[data-theme="dark"] .x-modal { background-color: #1d1d1f; }
+      @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .main > .section:not(#turfito), :root:not([data-theme="light"]) .foot, :root:not([data-theme="light"]) .x-modal { background-color: #1d1d1f; } }
+      #turfito.section { isolation: isolate; contain: paint; }
       .x-mp button { min-height: 44px !important; height: auto !important; box-sizing: border-box; display: inline-flex; align-items: center; }
       .x-updated { font: var(--type-caption); color: var(--text-secondary); }
       .x-hint { display: flex; align-items: center; gap: 8px; font: var(--type-label); color: var(--text-secondary); margin-bottom: 12px; }
@@ -1577,7 +1580,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             <p class="head__eyebrow">Quiniela · sábado 5 de diciembre de 2026</p>
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 15:20</p>
+            <p class="head__sub x-updated">Actualizado: miércoles 09/12/2026, 15:35</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
@@ -1992,26 +1995,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "6672", "4515", "1687", "6437", "0769", "8374", "1096", "5166", "4681", "6024", "2532", "6722", "3647", "5341", "1989", "2478", "4360", "6853", "2207", "4015"
           ],
           "Matutina": [
-            "8894",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8894", "7520", "1243", "1279", "1613", "2900", "4481", "7887", "1026", "3363", "8689", "0850", "5938", "0172", "5182", "2452", "5228", "7739", "3308", "8449"
           ]
         },
         "Santa Fe": {
@@ -2052,26 +2036,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "5865", "6919", "5386", "3389", "6997", "8759", "2147", "7233", "7361", "0013", "0709", "6972", "3286", "4261", "5189", "6042", "4163", "6488", "7970", "8476"
           ],
           "Matutina": [
-            "4341",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "4341", "6400", "1368", "6749", "4167", "7368", "1786", "1067", "0079", "3372", "9295", "9098", "7831", "2703", "4516", "1112", "2179", "4500", "1437", "9408"
           ]
         },
         "Mendoza": {
