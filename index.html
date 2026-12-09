@@ -565,7 +565,7 @@
         background: linear-gradient(180deg, #CFEFFF 0, #EAF8FF 100%);
         border-radius: 50% 50% 0 0 / 10px 10px 0 0;
       }
-      .x-rain { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+      .x-rain:not(html) { position: absolute; inset: 0; z-index: 1; pointer-events: none; } /* Lucas 09/12 20:08: html.x-rain es la lluvia del clima, no la del hero */
       .x-bill, .x-coin {
         position: absolute;
         top: -24px;
