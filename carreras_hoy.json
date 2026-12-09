@@ -1372,6 +1372,16 @@
        "dividendo": "31800.00"
       },
       {
+       "apuesta": "Triplo",
+       "mandil": "9/8/6",
+       "dividendo": "571250.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "5/9/8/6",
+       "dividendo": "421000.00"
+      },
+      {
        "apuesta": "Quintuplo",
        "mandil": "7/5/9/8/6",
        "dividendo": "2666650.00"
@@ -1414,6 +1424,18 @@
        "hit": "02",
        "combinacion": "08-06",
        "dividendo": "$ 31.800,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "09-08-06",
+       "dividendo": "$ 571.250,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "05-09-08-06",
+       "dividendo": "$ 421.000,00"
       },
       {
        "apu": "QTP",
