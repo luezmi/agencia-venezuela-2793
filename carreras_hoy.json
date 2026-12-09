@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:06",
+ "actualizado": "2026-12-09 19:21",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1300,11 +1300,62 @@
      "nro": 11,
      "hora": "19:15",
      "premio": "PREMIO ASTURIOLA 2020  (ALTERNATIVA) (OPCIONAL)",
-     "estado": "PROGRAMA_OFICIAL",
+     "estado": "RESULTADO_OFICIAL",
      "distancia": 1400,
-     "llegada": [],
-     "dividendos": [],
-     "extracto": []
+     "llegada": [
+      {
+       "puesto": 1,
+       "mandil": "6",
+       "caballo": "Shanidar",
+       "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 2,
+       "mandil": "4",
+       "caballo": "Nilfgaard",
+       "jockey": "Toñanez Rafael Facundo"
+      },
+      {
+       "puesto": 3,
+       "mandil": "2",
+       "caballo": "Ayamonte",
+       "jockey": "Carabajal Lucrecia Mariana"
+      },
+      {
+       "puesto": 4,
+       "mandil": "3",
+       "caballo": "Filippo",
+       "jockey": "Ortega Pavón Eduardo"
+      },
+      {
+       "puesto": 5,
+       "mandil": "5",
+       "caballo": "Lucerito",
+       "jockey": "Escudero Joaquín Alejandro"
+      },
+      {
+       "puesto": 6,
+       "mandil": "1",
+       "caballo": "Zuma Boy",
+       "jockey": "Martínez Lucas Fernando"
+      }
+     ],
+     "dividendos": [
+      {
+       "apuesta": "Ganador",
+       "mandil": "6",
+       "dividendo": "1.80"
+      }
+     ],
+     "extracto": [
+      {
+       "apu": "GAN",
+       "hit": "01",
+       "combinacion": "06",
+       "dividendo": "$ 1,80"
+      }
+     ],
+     "fuente": "turfpremium"
     },
     {
      "nro": 12,
