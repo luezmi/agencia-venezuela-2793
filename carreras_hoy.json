@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:52",
+ "actualizado": "2026-12-09 22:54",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1466,6 +1466,36 @@
        "mandil": "7",
        "caballo": "Bien Ahi",
        "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 5,
+       "mandil": "6",
+       "caballo": "Expresivo Trigger",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 6,
+       "mandil": "8",
+       "caballo": "Sabadell",
+       "jockey": "Carrizo Pablo Damián"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Buddy Benigno",
+       "jockey": "Colasso Laureano Vladimir"
+      },
+      {
+       "puesto": 8,
+       "mandil": "2",
+       "caballo": "Amiguito Geronimo",
+       "jockey": "Chávez Lucas Ignacio De Jesús"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Saltarino",
+       "jockey": "Cuellar César Leonor"
       }
      ],
      "dividendos": [
