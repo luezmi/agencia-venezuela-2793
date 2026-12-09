@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 20:20",
+ "actualizado": "2026-12-09 20:30",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1618,6 +1618,36 @@
        "mandil": "11",
        "caballo": "Rompe El Silencio",
        "jockey": "Díaz Isaias Andrés"
+      },
+      {
+       "puesto": 7,
+       "mandil": "10",
+       "caballo": "Gran Conversor",
+       "jockey": "Córdoba Luis"
+      },
+      {
+       "puesto": 8,
+       "mandil": "4",
+       "caballo": "Flitzer",
+       "jockey": "Roncoli Orlando Pehuen"
+      },
+      {
+       "puesto": 9,
+       "mandil": "1",
+       "caballo": "Timbaland",
+       "jockey": "Balmaceda Lautaro Emanuel"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "Blondie Hat",
+       "jockey": "Acuña Leo Nicolás"
+      },
+      {
+       "puesto": 11,
+       "mandil": "7",
+       "caballo": "Emperador De Trenque",
+       "jockey": "Villagra Juan Cruz"
       }
      ],
      "dividendos": [
@@ -1625,6 +1655,51 @@
        "apuesta": "Ganador",
        "mandil": "9",
        "dividendo": "3.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "9",
+       "dividendo": "2.70"
+      },
+      {
+       "apuesta": "Segundo",
+       "mandil": "3",
+       "dividendo": "2.80"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "9",
+       "dividendo": "1.15"
+      },
+      {
+       "apuesta": "Tercero",
+       "mandil": "3",
+       "dividendo": "1.65"
+      },
+      {
+       "apuesta": "Imperfecta",
+       "mandil": "3/9",
+       "dividendo": "41750.00"
+      },
+      {
+       "apuesta": "Cuatrifecta",
+       "mandil": "9/3/6/5",
+       "dividendo": "1299800.00"
+      },
+      {
+       "apuesta": "Doble",
+       "mandil": "9/9",
+       "dividendo": "32250.00"
+      },
+      {
+       "apuesta": "Triplo",
+       "mandil": "6/9/9",
+       "dividendo": "47500.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "8/6/9/9",
+       "dividendo": "350800.00"
       }
      ],
      "extracto": [
@@ -1633,6 +1708,60 @@
        "hit": "01",
        "combinacion": "09",
        "dividendo": "$ 3,70"
+      },
+      {
+       "apu": "SEG",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 2,70"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 2,80"
+      },
+      {
+       "apu": "TER",
+       "hit": "01",
+       "combinacion": "09",
+       "dividendo": "$ 1,15"
+      },
+      {
+       "apu": "",
+       "hit": "01",
+       "combinacion": "03",
+       "dividendo": "$ 1,65"
+      },
+      {
+       "apu": "IMP",
+       "hit": "02",
+       "combinacion": "03-09",
+       "dividendo": "$ 41.750,00"
+      },
+      {
+       "apu": "CUA",
+       "hit": "04",
+       "combinacion": "09-03-06-05",
+       "dividendo": "$ 1.299.800,00"
+      },
+      {
+       "apu": "DOB",
+       "hit": "02",
+       "combinacion": "09-09",
+       "dividendo": "$ 32.250,00"
+      },
+      {
+       "apu": "TPL",
+       "hit": "03",
+       "combinacion": "06-09-09",
+       "dividendo": "$ 47.500,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "08-06-09-09",
+       "dividendo": "$ 350.800,00"
       }
      ],
      "fuente": "turfpremium"
