@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09 19:28",
+ "actualizado": "2026-12-09 19:29",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -1306,38 +1306,26 @@
       {
        "puesto": 1,
        "mandil": "6",
-       "caballo": "Shanidar",
-       "jockey": "Borda Gonzalo Damián"
+       "caballo": "SHANIDAR",
+       "jockey": "BORDA GONZALO DAMIÁN"
       },
       {
        "puesto": 2,
        "mandil": "4",
-       "caballo": "Nilfgaard",
-       "jockey": "Toñanez Rafael Facundo"
+       "caballo": "NILFGAARD",
+       "jockey": "TOÑANEZ RAFAEL FACUNDO"
       },
       {
        "puesto": 3,
        "mandil": "2",
-       "caballo": "Ayamonte",
-       "jockey": "Carabajal Lucrecia Mariana"
+       "caballo": "AYAMONTE",
+       "jockey": "CARABAJAL LUCRECIA MARIANA"
       },
       {
        "puesto": 4,
        "mandil": "3",
-       "caballo": "Filippo",
-       "jockey": "Ortega Pavón Eduardo"
-      },
-      {
-       "puesto": 5,
-       "mandil": "5",
-       "caballo": "Lucerito",
-       "jockey": "Escudero Joaquín Alejandro"
-      },
-      {
-       "puesto": 6,
-       "mandil": "1",
-       "caballo": "Zuma Boy",
-       "jockey": "Martínez Lucas Fernando"
+       "caballo": "FILIPPO",
+       "jockey": "ORTEGA PAVÓN EDUARDO"
       }
      ],
      "dividendos": [
