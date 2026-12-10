@@ -109,6 +109,23 @@
       }
       html, body, .page, .main, .main > .section:not(#turfito), .foot, .main > .section > .links .btn, .x-modal { background-color: var(--fill-primary-on) !important; background-image: none !important; }
       html::before, html::after, body::before, body::after, .page::before, .page::after, .main::before, .main::after { content: none !important; display: none !important; }
+      /* Contraste fijo en modo oscuro: pestaña activa, ventana de premios y cabeza */
+      :root[data-theme="dark"] .nav .seg a[aria-current="true"] { background-color: #f5f5f7 !important; color: #1d1d1f !important; }
+      :root[data-theme="dark"] .x-modal { background-color: #1d1d1f !important; color: #f5f5f7; }
+      :root[data-theme="dark"] .x-premios li.is-cabeza { background-color: #3a3a3d; color: #f5f5f7; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) .nav .seg a[aria-current="true"] { background-color: #f5f5f7 !important; color: #1d1d1f !important; }
+        :root:not([data-theme="light"]) .x-modal { background-color: #1d1d1f !important; color: #f5f5f7; }
+        :root:not([data-theme="light"]) .x-premios li.is-cabeza { background-color: #3a3a3d; color: #f5f5f7; }
+      }
+      .x-wabtn-row > .x-dlbtn, #contacto .cards > div > :is(h3, p:not(.fineprint)) { color: #1d1d1f !important; opacity: 1 !important; }
+      .callout .x-live .x-live__t { color: #1d1d1f !important; background-color: #ffffff !important; }
+      :root[data-theme="dark"] :is(.x-wabtn-row > .x-dlbtn, #contacto .cards > div > h3, #contacto .cards > div > p:not(.fineprint)) { color: #f5f5f7 !important; }
+      :root[data-theme="dark"] .callout .x-live .x-live__t { color: #f5f5f7 !important; background-color: #1d1d1f !important; }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) :is(.x-wabtn-row > .x-dlbtn, #contacto .cards > div > h3, #contacto .cards > div > p:not(.fineprint)) { color: #f5f5f7 !important; }
+        :root:not([data-theme="light"]) .callout .x-live .x-live__t { color: #f5f5f7 !important; background-color: #1d1d1f !important; }
+      }
       #turfito.section { isolation: isolate; contain: paint; }
       .x-mp button { min-height: 44px !important; height: auto !important; box-sizing: border-box; display: inline-flex; align-items: center; }
       .x-updated { font: var(--type-caption); color: var(--text-secondary); }
