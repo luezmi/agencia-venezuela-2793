@@ -2995,7 +2995,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           SORTEOS.forEach(function (t) {
             for (var lot in RESULTADOS) {
               var r = RESULTADOS[lot] && RESULTADOS[lot][t];
-              if (r && String(r).trim() !== "") { last = t; break; }
+              if (r && String(r).replace(/,/g, "").trim() !== "") { last = t; break; }
             }
           });
           return last;
