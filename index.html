@@ -1028,15 +1028,14 @@
       .x-turf__go .x-turf__live { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3) 0, rgba(255, 255, 255, 0.06) 48%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.08) 100%), #E5483F; color: #fff; border-bottom-color: #8E1E18; }
       .x-turf .fineprint { margin: 0; }
       /* Turfito: live YouTube player of the selected hipódromo, loaded lazily */
-      .x-turftv { display: grid; gap: 8px; }
-      .x-turftv__frame { position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: var(--r-l); overflow: hidden; background: #0B2F4A; box-shadow: 0 6px 16px -6px rgba(11, 47, 74, 0.45); }
-      .x-turftv__cover { position: absolute; inset: 0; display: grid; place-content: center; gap: 6px; width: 100%; border: 0; cursor: pointer; text-align: center; color: #fff; font: var(--type-heading); font-weight: var(--weight-bold); background: radial-gradient(circle at 50% 45%, #1E5F8C 0, #0B2F4A 70%); }
-      .x-turftv__cover small { font: var(--type-label); opacity: 0.85; }
-      .x-turftv__cover:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
-      .x-turftv__badge { position: absolute; top: 12px; left: 12px; z-index: 1; pointer-events: none; padding: 2px 10px; border-radius: var(--r-pill); background: #C0281F; color: #fff; font: var(--type-tag); font-weight: var(--weight-bold); }
-      .x-turftv__cover { text-decoration: none; }
-      .x-turftv .fineprint { margin: 0; }
-      #turfito .x-turftv .link { color: #0B2F4A; }
+      .x-turftv { display: grid; gap: 8px; max-width: 880px; }
+      .x-turftv__frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-l); overflow: hidden; background: #0B2F4A; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.18), 0 10px 24px -8px rgba(11, 47, 74, 0.45); }
+      .x-turftv__cover { text-decoration: none; position: absolute; inset: 0; width: 100%; height: 100%; display: grid; place-content: center; justify-items: center; gap: 12px; border: 0; padding: 16px; cursor: pointer; color: #fff; font: var(--type-label); background: radial-gradient(120% 90% at 50% 30%, #1C5F8A 0, #0B2F4A 70%); }
+      .x-turftv__cover .x-histbtn { pointer-events: none; min-height: 60px; font-size: var(--size-heading); }
+      .x-turftv__cover:hover .x-histbtn { transform: translateY(-2px); }
+      .x-turftv__cover:focus-visible { outline: 3px solid #FFC93C; outline-offset: -3px; }
+      .x-turftv__badge { display: inline-flex; align-items: center; gap: 6px; font: var(--type-tag); font-weight: var(--weight-bold); letter-spacing: 0.08em; text-transform: uppercase; }
+      .x-turftv__badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #E5483F; }
       .x-turf .x-wabtn-row { margin-top: 0; justify-content: flex-start; }
       /* Turfito: resultados oficiales del día (carreras_hoy.json) */
       .x-turfres { display: grid; gap: 12px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); }
@@ -1662,6 +1661,44 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           </dialog>
         </section>
 
+        <section class="section" id="aviso-sincarreras" aria-label="Sin carreras el domingo 13 de diciembre">
+<style>#aviso-sincarreras .x-sinc{border-radius:22px;background:linear-gradient(180deg,#8cd2f5 0%,#5ab4eb 100%);padding:16px;color:#0a1e46;box-shadow:0 6px 18px rgba(20,80,140,.18)}#aviso-sincarreras .x-sinc__head{display:flex;align-items:center;gap:8px;margin:0;font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#0a2a5a}#aviso-sincarreras .x-sinc__head::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd60a;box-shadow:0 0 0 2px rgba(255,255,255,.6)}#aviso-sincarreras .x-sinc p{margin:6px 0 0;font-size:16px;line-height:1.35}</style>
+          <div class="x-sinc" role="note">
+            <p class="x-sinc__head">Turf</p>
+            <p><strong>Domingo 13 de diciembre no hay carreras programadas.</strong></p>
+          </div>
+<script>(function(){var t=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);if(t>"2026-12-13"){var e=document.getElementById("aviso-sincarreras");if(e)e.remove();}})();</script>
+        </section>
+
+        <section class="section" id="turfito" data-nav="Turfito">
+          <div class="head">
+            <p class="head__eyebrow">Carreras</p>
+            <h2>Turfito 🏇</h2>
+            <p class="head__sub">Resultados y carreras en vivo de cada hipódromo.</p>
+          </div>
+          <div class="x-turf">
+            <div class="x-turf__sel" role="group" aria-label="Elegí el hipódromo">
+              <button type="button" class="x-turf__hipo" data-hipo="San Isidro" aria-pressed="true">San Isidro</button>
+              <button type="button" class="x-turf__hipo" data-hipo="Palermo" aria-pressed="false">Palermo</button>
+              <button type="button" class="x-turf__hipo" data-hipo="La Plata" aria-pressed="false">La Plata</button>
+            </div>
+            <p class="x-turf__now" id="turf-now" aria-live="polite">Hipódromo de San Isidro</p><p class="x-tcd" id="x-tcd" aria-live="polite" hidden></p><style id="x-tcd-css">#turfito .x-tcd{display:inline-block;margin:4px 0 6px;padding:3px 10px;border-radius:999px;background:#fff;color:#111;border:1px solid rgba(0,0,0,.15);font-size:.85em;font-weight:600}</style><script id="x-tcd-js">(function(){function arNow(){var a=new Date(Date.now()-3*3600e3);return {d:a.toISOString().slice(0,10),m:a.getUTCHours()*60+a.getUTCMinutes()}}function fmt(x){var h=Math.floor(x/60),mm=x%60;return h>0?(h+" h "+mm+" min"):(mm+" min")}function races(){var out=[],now=arNow();try{var hs=(JSON.parse(document.getElementById("x-carreras-data").textContent)||{}).hipodromos||{};for(var k in hs){var o=hs[k];if(!o||o.fecha!==now.d||!o.carreras)continue;o.carreras.forEach(function(c){var p=String(c.hora||"").split(":");if(p.length<2)return;out.push({h:k,n:c.nro,t:(+p[0])*60+(+p[1]),done:!!(c.llegada&&c.llegada.length)})})}}catch(e){}out.sort(function(a,b){return a.t-b.t});return out}function tick(){var el=document.getElementById("x-tcd");if(!el)return;var r=races(),m=arNow().m;if(!r.length||m<480){el.hidden=true;return}var f=r[0],ini=f.t-30;var txt="";if(m<ini){txt="Faltan "+fmt(ini-m)+" para la reuni\u00f3n de "+f.h+" (1\u00aa carrera "+pad(f.t)+")"}else if(m<f.t){txt="\u00a1Arranc\u00f3 la reuni\u00f3n de "+f.h+"! 1\u00aa carrera en "+fmt(f.t-m)}else{el.hidden=true;return}el.textContent=txt;el.hidden=false}function pad(t){var h=Math.floor(t/60),mm=t%60;return h+":"+(mm<10?"0":"")+mm}tick();setInterval(tick,5000);document.addEventListener("visibilitychange",tick);window.addEventListener("pageshow",tick)})();</script>
+            <div class="x-turftv" aria-label="En vivo">
+              <div class="x-turftv__frame" id="turf-tv">
+                <a class="x-turftv__cover" id="turf-tv-cover" href="https://www.youtube.com/channel/UC3M7efaO9uxT0LTl3BSKvGg/live" target="_blank" rel="noopener" aria-label="Ver en vivo San Isidro en YouTube (abre en una pestaña nueva)">
+                  <span class="x-turftv__badge">En vivo · <span id="turf-tv-name">San Isidro</span></span>
+                  <span class="x-histbtn x-turf__live">▶ Ver en vivo</span>
+                </a>
+              </div>
+            </div>
+            <p class="fineprint">Transmisión oficial de cada hipódromo. Jugá tu Turfito en la agencia o por WhatsApp. +18</p>
+            <div class="x-turfres" id="turf-results" aria-live="polite" hidden></div>
+            <div class="x-turfprev" id="turf-prev" hidden></div>
+            <p class="x-wabtn-row" id="turf-revista"><a class="x-histbtn" href="revista_turf.pdf?v=20261212" download="Sábado 12-12.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📥</span> Descargar revista <span id="turf-revista-name">(Sábado 12-12)</span></a></p>
+            <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491156059882?text=Hola!%20Quiero%20jugar%20al%20Turfito" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá Turfito por WhatsApp</a></p>
+          </div>
+        </section>
+
         <section class="section" id="juegos" data-nav="Juegos">
           <div class="head">
             <p class="head__eyebrow">Juegos · últimos resultados</p>
@@ -1832,41 +1869,6 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           </div>
         </section>
 
-        <section class="section" id="aviso-sincarreras" aria-label="Sin carreras el domingo 13 de diciembre">
-<style>#aviso-sincarreras .x-sinc{border-radius:22px;background:linear-gradient(180deg,#8cd2f5 0%,#5ab4eb 100%);padding:16px;color:#0a1e46;box-shadow:0 6px 18px rgba(20,80,140,.18)}#aviso-sincarreras .x-sinc__head{display:flex;align-items:center;gap:8px;margin:0;font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#0a2a5a}#aviso-sincarreras .x-sinc__head::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd60a;box-shadow:0 0 0 2px rgba(255,255,255,.6)}#aviso-sincarreras .x-sinc p{margin:6px 0 0;font-size:16px;line-height:1.35}</style>
-          <div class="x-sinc" role="note">
-            <p class="x-sinc__head">Turf</p>
-            <p><strong>Domingo 13 de diciembre no hay carreras programadas.</strong></p>
-          </div>
-<script>(function(){var t=new Date(Date.now()-3*3600e3).toISOString().slice(0,10);if(t>"2026-12-13"){var e=document.getElementById("aviso-sincarreras");if(e)e.remove();}})();</script>
-        </section>
-
-        <section class="section" id="turfito" data-nav="Turfito">
-          <div class="head">
-            <p class="head__eyebrow">Carreras</p>
-            <h2>Turfito 🏇</h2>
-            <p class="head__sub">Resultados y carreras en vivo de cada hipódromo.</p>
-          </div>
-          <div class="x-turf">
-            <div class="x-turf__sel" role="group" aria-label="Elegí el hipódromo">
-              <button type="button" class="x-turf__hipo" data-hipo="San Isidro" aria-pressed="true">San Isidro</button>
-              <button type="button" class="x-turf__hipo" data-hipo="Palermo" aria-pressed="false">Palermo</button>
-              <button type="button" class="x-turf__hipo" data-hipo="La Plata" aria-pressed="false">La Plata</button>
-            </div>
-            <p class="x-turf__now" id="turf-now" aria-live="polite">Hipódromo de San Isidro</p><p class="x-tcd" id="x-tcd" aria-live="polite" hidden></p><style id="x-tcd-css">#turfito .x-tcd{display:inline-block;margin:4px 0 6px;padding:3px 10px;border-radius:999px;background:#fff;color:#111;border:1px solid rgba(0,0,0,.15);font-size:.85em;font-weight:600}</style><script id="x-tcd-js">(function(){function arNow(){var a=new Date(Date.now()-3*3600e3);return {d:a.toISOString().slice(0,10),m:a.getUTCHours()*60+a.getUTCMinutes()}}function fmt(x){var h=Math.floor(x/60),mm=x%60;return h>0?(h+" h "+mm+" min"):(mm+" min")}function races(){var out=[],now=arNow();try{var hs=(JSON.parse(document.getElementById("x-carreras-data").textContent)||{}).hipodromos||{};for(var k in hs){var o=hs[k];if(!o||o.fecha!==now.d||!o.carreras)continue;o.carreras.forEach(function(c){var p=String(c.hora||"").split(":");if(p.length<2)return;out.push({h:k,n:c.nro,t:(+p[0])*60+(+p[1]),done:!!(c.llegada&&c.llegada.length)})})}}catch(e){}out.sort(function(a,b){return a.t-b.t});return out}function tick(){var el=document.getElementById("x-tcd");if(!el)return;var r=races(),m=arNow().m;if(!r.length||m<480){el.hidden=true;return}var f=r[0],ini=f.t-30;var txt="";if(m<ini){txt="Faltan "+fmt(ini-m)+" para la reuni\u00f3n de "+f.h+" (1\u00aa carrera "+pad(f.t)+")"}else if(m<f.t){txt="\u00a1Arranc\u00f3 la reuni\u00f3n de "+f.h+"! 1\u00aa carrera en "+fmt(f.t-m)}else{el.hidden=true;return}el.textContent=txt;el.hidden=false}function pad(t){var h=Math.floor(t/60),mm=t%60;return h+":"+(mm<10?"0":"")+mm}tick();setInterval(tick,5000);document.addEventListener("visibilitychange",tick);window.addEventListener("pageshow",tick)})();</script>
-            <div class="x-turftv" id="turf-tv">
-              <div class="x-turftv__frame">
-                <span class="x-turftv__badge">🔴 En vivo</span>
-                <a class="x-turftv__cover" id="turf-tv-cover" href="https://www.youtube.com/channel/UC3M7efaO9uxT0LTl3BSKvGg/live" target="_blank" rel="noopener" aria-label="Ver en vivo San Isidro en YouTube (abre en una pestaña nueva)"><span>▶ Ver en vivo</span><small id="turf-tv-name">San Isidro</small></a>
-              </div>
-            </div>
-            <p class="fineprint">Transmisión oficial de cada hipódromo. Jugá tu Turfito en la agencia o por WhatsApp. +18</p>
-            <div class="x-turfres" id="turf-results" aria-live="polite" hidden></div>
-            <div class="x-turfprev" id="turf-prev" hidden></div>
-            <p class="x-wabtn-row" id="turf-revista"><a class="x-histbtn" href="revista_turf.pdf?v=20261212" download="Sábado 12-12.pdf" target="_blank" rel="noopener"><span aria-hidden="true">📥</span> Descargar revista <span id="turf-revista-name">(Sábado 12-12)</span></a></p>
-            <p class="x-wabtn-row"><a class="x-wabtn" href="https://wa.me/5491156059882?text=Hola!%20Quiero%20jugar%20al%20Turfito" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><use href="#x-wa-ico" /></svg>Jugá Turfito por WhatsApp</a></p>
-          </div>
-        </section>
 
         <section class="section" id="contacto" data-nav="Contacto">
           <div class="head">
