@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14 20:30",
+ "actualizado": "2026-12-14 20:31",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -2606,6 +2606,24 @@
        "mandil": "7",
        "caballo": "Rose Island",
        "jockey": "Fernandes Goncalves Francisco"
+      },
+      {
+       "puesto": 5,
+       "mandil": "12",
+       "caballo": "Briatica",
+       "jockey": "Gil Santino"
+      },
+      {
+       "puesto": 6,
+       "mandil": "2",
+       "caballo": "Emma Tom",
+       "jockey": "Torres Esteban Emanuel"
+      },
+      {
+       "puesto": 7,
+       "mandil": "6",
+       "caballo": "Miss Roberts Rim",
+       "jockey": "Noriega Cobian Lucas Jesús"
       }
      ],
      "dividendos": [],
