@@ -1414,24 +1414,24 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           <div class="head">
             
             <h2>Las cabezas del día, en nuestro cartel.</h2>
-            <p class="head__sub x-updated">Actualizado: martes 15/12/2026, 12:55</p>
+            <p class="head__sub x-updated">Actualizado: martes 15/12/2026, 15:20</p>
           </div>
           <div>
             <p class="x-hint">Tocá un número para ver los 20 premios</p>
             <p class="x-past" id="q-past" hidden><span class="chip chip--solid" id="q-past-label"></span><button type="button" class="x-histback" id="q-today">Volver a hoy</button></p>
             <div class="x-signscroll">
               <div class="x-sign" id="q-sign">
-                <img src="cartel_cabezas_sitio.jpg?v=1797358392" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Uruguaya y Mendoza, en los sorteos Previa, Primera, Matutina, Vespertina y Nocturna" data-fecha="" />
-                <img src="cartel_2026-12-14.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
-                <img src="cartel_2026-12-12.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
-                <img src="cartel_2026-12-11.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
-                <img src="cartel_2026-12-10.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
-                <img src="cartel_2026-12-09.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
-                <img src="cartel_2026-12-07.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
-                <img src="cartel_2026-12-05.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
-                <img src="cartel_2026-12-04.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
-                <img src="cartel_2026-12-03.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
-                <img src="cartel_2026-12-02.jpg?v=20261215_1255" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
+                <img src="cartel_cabezas_sitio.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del día del martes 15/12/2026: Ciudad, Provincia, Córdoba, Santa Fe, Entre Ríos, Uruguaya y Mendoza, en los sorteos Previa, Primera, Matutina, Vespertina y Nocturna" data-fecha="" />
+                <img src="cartel_2026-12-14.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 14/12/2026" data-fecha="2026-12-14" loading="lazy" hidden />
+                <img src="cartel_2026-12-12.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 12/12/2026" data-fecha="2026-12-12" loading="lazy" hidden />
+                <img src="cartel_2026-12-11.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 11/12/2026" data-fecha="2026-12-11" loading="lazy" hidden />
+                <img src="cartel_2026-12-10.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 10/12/2026" data-fecha="2026-12-10" loading="lazy" hidden />
+                <img src="cartel_2026-12-09.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 9/12/2026" data-fecha="2026-12-09" loading="lazy" hidden />
+                <img src="cartel_2026-12-07.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del lunes 7/12/2026" data-fecha="2026-12-07" loading="lazy" hidden />
+                <img src="cartel_2026-12-05.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del sábado 5/12/2026" data-fecha="2026-12-05" loading="lazy" hidden />
+                <img src="cartel_2026-12-04.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del viernes 4/12/2026" data-fecha="2026-12-04" loading="lazy" hidden />
+                <img src="cartel_2026-12-03.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del jueves 3/12/2026" data-fecha="2026-12-03" loading="lazy" hidden />
+                <img src="cartel_2026-12-02.jpg?v=1512m" width="1376" height="849" alt="Cartel de la agencia con las cabezas del miércoles 2/12/2026" data-fecha="2026-12-02" loading="lazy" hidden />
               </div>
             </div>
             <p class="x-wabtn-row"><button type="button" class="x-histbtn" id="h-toggle" aria-expanded="false" aria-controls="h-panel"><span aria-hidden="true">📅</span> Ver resultados de otro día</button><button type="button" class="x-dlbtn" id="q-dl"><span aria-hidden="true">⬇</span> Descargar imagen</button><span aria-hidden="true" style="position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;clip-path:inset(50%)!important;opacity:0!important;pointer-events:none!important;margin:0!important;padding:0!important;border:0!important"><img id="q-gif" src="cabezas_animada.gif?v=20261212-212002" alt="" aria-hidden="true" width="1" height="1" style="width:1px!important;height:1px!important;max-width:1px!important;display:block!important" /></span></p>
@@ -1767,7 +1767,28 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
             "1617",
             "5060"
           ],
-          "Matutina": [],
+          "Matutina": [
+            "8024",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
           "Vespertina": [],
           "Nocturna": []
         },
@@ -1888,25 +1909,25 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "6527",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "0420",
+            "0148",
+            "0403",
+            "8794",
+            "6938",
+            "8851",
+            "9507",
+            "5634",
+            "0442",
+            "8310",
+            "0628",
+            "9715",
+            "1356",
+            "1602",
+            "1117",
+            "9009",
+            "6460",
+            "1669",
+            "2077"
           ],
           "Vespertina": [],
           "Nocturna": []
@@ -2077,32 +2098,30 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
           ],
           "Matutina": [
             "1013",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
+            "8444",
+            "5332",
+            "5210",
+            "4187",
+            "5019",
+            "4678",
+            "9647",
+            "5403",
+            "3035",
+            "3812",
+            "8184",
+            "1109",
+            "3669",
+            "7602",
+            "1316",
+            "2834",
+            "9478",
+            "8836",
+            "4165"
           ],
           "Vespertina": [],
           "Nocturna": []
         },
         "Uruguaya": {
-          "Previa": [],
-          "Primera": [],
           "Matutina": [],
           "Vespertina": [],
           "Nocturna": []
