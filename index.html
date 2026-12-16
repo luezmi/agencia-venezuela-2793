@@ -4576,6 +4576,36 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
       })();
     </script>
     <script src="hark.js"></script>
+    <script id="x-contrast-js">
+      (function () {
+        var RULES = [
+          ["a.x-wabtn, a.x-wa", "#0a6e35", "#fff"],
+          [".x-mp a", "#009ee3", "#0f2359"],
+          [".x-live-tg", null, "#1d1d1f"]
+        ];
+        function paint(el, bg, fg) {
+          if (bg && el.style.getPropertyValue("background-color") !== bg) el.style.setProperty("background-color", bg, "important");
+          el.style.setProperty("color", fg, "important");
+          [].forEach.call(el.querySelectorAll("span, b, strong"), function (c) { c.style.setProperty("color", fg, "important"); });
+        }
+        function run() {
+          RULES.forEach(function (r) {
+            [].forEach.call(document.querySelectorAll(r[0]), function (el) {
+              if (r[1] === null) {
+                [].forEach.call(el.querySelectorAll(".lb, .car"), function (c) { c.style.setProperty("color", r[2], "important"); });
+                var bg = getComputedStyle(el).backgroundColor;
+                if (/rgba?\(255, 255, 255/.test(bg)) return;
+                el.style.setProperty("background-color", "#fff", "important");
+              } else paint(el, r[1], r[2]);
+            });
+          });
+        }
+        run();
+        document.addEventListener("DOMContentLoaded", run);
+        window.addEventListener("load", run);
+        var n = 0, t = setInterval(function () { run(); if (++n > 20) clearInterval(t); }, 500);
+      })();
+    </script>
     <script>
       (function () {
         var NUEVA = "https://luezmi.github.io/agencia-venezuela-2793/";
