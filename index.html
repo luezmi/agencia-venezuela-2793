@@ -560,8 +560,6 @@
       .callout .x-live .x-live__t { color: inherit !important; background: transparent !important; opacity: 1 !important; text-shadow: none !important; }
       .x-live-tg span, .x-live-tg b, .x-live__top span, .x-live__nt, .x-live__lbl { background: transparent !important; box-shadow: none !important; }
       .x-live-tg, .x-live-tg *, .callout .x-live .x-live__top, .callout .x-live .x-live__top .x-live__t { color: #fff !important; }
-      html body .callout .x-live .x-live__top { background-color: #1d1d1f !important; border-radius: var(--r-s); padding: 6px 10px; }
-      html body .callout .x-live .x-live__top .x-live__pill { background-color: #c4001a !important; color: #fff !important; padding: 2px 8px; border-radius: var(--r-pill); }
       @media (max-width: 899px) {
         .x-hero-compact .hero__copy { padding: 26px 12px 6px; max-width: none; }
         .x-hero-compact .hero__sub { max-width: none; }
@@ -3539,18 +3537,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
                 var m = bg.match(/[\d.]+/g) || [255, 255, 255, 1];
                 var dark = (m[3] === undefined || +m[3] > 0.5) && (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) < 128;
                 var fg = dark ? "#fff" : r[2];
-                [].forEach.call(el.querySelectorAll(".lb, .car"), function (c) {
-                  var cb = "rgb(255, 255, 255)", nd = c;
-                  while (nd && nd.nodeType === 1) {
-                    var cc = getComputedStyle(nd).backgroundColor, ccm = cc.match(/[\d.]+/g);
-                    if (ccm && (ccm[3] === undefined || +ccm[3] > 0.5)) { cb = cc; break; }
-                    nd = nd.parentElement;
-                  }
-                  var k = cb.match(/[\d.]+/g) || [255, 255, 255];
-                  var dk = (0.299 * k[0] + 0.587 * k[1] + 0.114 * k[2]) < 128;
-                  c.style.setProperty("color", dk ? "#fff" : r[2], "important");
-                  c.style.setProperty("-webkit-text-fill-color", dk ? "#fff" : r[2], "important");
-                });
+                [].forEach.call(el.querySelectorAll(".lb, .car"), function (c) { c.style.setProperty("color", fg, "important"); });
               } else paint(el, r[1], r[2]);
             });
           });
@@ -3559,7 +3546,6 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
         document.addEventListener("DOMContentLoaded", run);
         window.addEventListener("load", run);
         var n = 0, t = setInterval(function () { run(); if (++n > 20) clearInterval(t); }, 500);
-        if (window.MutationObserver) new MutationObserver(function () { run(); }).observe(document.body, { subtree: true, attributes: true, attributeFilter: ["class"] });
       })();
     </script>
     <script>
