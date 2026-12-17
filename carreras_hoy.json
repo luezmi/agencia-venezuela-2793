@@ -639,6 +639,24 @@
        "mandil": "6",
        "caballo": "Solo Estoy Jugando",
        "jockey": "Rivarola Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "7",
+       "caballo": "Miro Dubai",
+       "jockey": "Arias Daniel Eduardo"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Mundo Libre",
+       "jockey": "Gallego Ariel Arnaldo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "5",
+       "caballo": "Major Mancake",
+       "jockey": "Mansilla Gonzalo Lautaro"
       }
      ],
      "dividendos": [],
