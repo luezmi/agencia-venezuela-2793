@@ -3952,6 +3952,7 @@ else{window.open("https://www.mercadopago.com.ar/","_blank")}return false}
         var NUEVA = "https://luezmi.github.io/agencia-venezuela-2793/";
         var host = (location.hostname || "").toLowerCase();
         if (/github\.io$/.test(host)) return;
+        if (/\.amazonaws\.com$/.test(host)) return;
         if (navigator.webdriver) return;
         function franja() {
           if (document.getElementById("x-mudanza")) return;
