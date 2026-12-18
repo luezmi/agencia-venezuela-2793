@@ -1651,6 +1651,30 @@
        "mandil": "7",
        "caballo": "Mary Stripes",
        "jockey": "Enrique Brian Rodrigo"
+      },
+      {
+       "puesto": 7,
+       "mandil": "5",
+       "caballo": "Escandell",
+       "jockey": "Mansilla Gonzalo Lautaro"
+      },
+      {
+       "puesto": 8,
+       "mandil": "9",
+       "caballo": "Niña Jofi",
+       "jockey": "Barrueco Ramiro Rodolfo"
+      },
+      {
+       "puesto": 9,
+       "mandil": "8",
+       "caballo": "Intra Sound",
+       "jockey": "Cardozo Diego Nicolás"
+      },
+      {
+       "puesto": 10,
+       "mandil": "2",
+       "caballo": "La Oda",
+       "jockey": "Marinhas Andrea Soledad"
       }
      ],
      "dividendos": [],
