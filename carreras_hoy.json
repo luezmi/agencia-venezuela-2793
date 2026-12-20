@@ -1383,6 +1383,30 @@
        "mandil": "9",
        "caballo": "Santo Candy",
        "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 7,
+       "mandil": "2",
+       "caballo": "Glorioso Gem",
+       "jockey": "Bascuñan Rodrigo Daniel"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Emm Jugador",
+       "jockey": "Benitez Vera Jorge Ramon"
+      },
+      {
+       "puesto": 9,
+       "mandil": "3",
+       "caballo": "Dexter",
+       "jockey": "Arce Dario"
+      },
+      {
+       "puesto": 9,
+       "mandil": "7",
+       "caballo": "Limon Y Miel",
+       "jockey": "Ortega Pavon Eduardo"
       }
      ],
      "dividendos": [
@@ -1433,7 +1457,7 @@
       },
       {
        "apuesta": "Cuaterna",
-       "mandil": "4/3/1/11",
+       "mandil": "4,6/3/1/11",
        "dividendo": "147450.00"
       }
      ],
@@ -1495,11 +1519,11 @@
       {
        "apu": "CTA",
        "hit": "04",
-       "combinacion": "04-03-01-11",
+       "combinacion": "04,06-03-01-11",
        "dividendo": "$ 147.450,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     },
     {
      "nro": 10,
