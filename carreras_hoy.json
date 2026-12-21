@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21 14:08",
+ "actualizado": "2026-12-21 14:15",
  "hipodromos": {
   "San Isidro": null,
   "Palermo": {
@@ -167,6 +167,24 @@
        "mandil": "1",
        "caballo": "Blondie Harry",
        "jockey": "Cuellar César Leonor"
+      },
+      {
+       "puesto": 8,
+       "mandil": "5",
+       "caballo": "Valid Always",
+       "jockey": "Noriega Cobian Lucas Jesús"
+      },
+      {
+       "puesto": 9,
+       "mandil": "9",
+       "caballo": "Dar La Vida",
+       "jockey": "Villagra Juan Cruz"
+      },
+      {
+       "puesto": 10,
+       "mandil": "8",
+       "caballo": "Rechazada Kir",
+       "jockey": "Weisheim Enrique Carlos Eduardo"
       }
      ],
      "dividendos": [],
