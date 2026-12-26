@@ -2071,6 +2071,18 @@
        "mandil": "11",
        "caballo": "Entrecata",
        "jockey": "Borda Gonzalo Damián"
+      },
+      {
+       "puesto": 10,
+       "mandil": "3",
+       "caballo": "Pressuere Queen",
+       "jockey": "Aguirre Ramon Ariel"
+      },
+      {
+       "puesto": 11,
+       "mandil": "10",
+       "caballo": "Linda Zensacion",
+       "jockey": "Coria Facundo Marcelo"
       }
      ],
      "dividendos": [
@@ -2123,6 +2135,11 @@
        "apuesta": "Triplo",
        "mandil": "6/8/8",
        "dividendo": "863750.00"
+      },
+      {
+       "apuesta": "Cuaterna",
+       "mandil": "6/6/8/5,8",
+       "dividendo": "1901000.00"
       }
      ],
      "extracto": [
@@ -2185,9 +2202,15 @@
        "hit": "03",
        "combinacion": "06-08-08",
        "dividendo": "$ 863.750,00"
+      },
+      {
+       "apu": "CTA",
+       "hit": "04",
+       "combinacion": "06-06-08-05,08",
+       "dividendo": "$ 1.901.000,00"
       }
      ],
-     "fuente": "turfpremium"
+     "fuente": "oficial"
     }
    ]
   },
