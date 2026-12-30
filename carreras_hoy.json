@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30 17:33",
+ "actualizado": "2026-12-30 17:41",
  "hipodromos": {
   "San Isidro": {
    "hipodromo": "San Isidro",
@@ -964,25 +964,25 @@
        "puesto": 7,
        "mandil": "7",
        "caballo": "Crispado Key",
-       "jockey": "Weisheim Enrique Carlos Eduardo"
+       "jockey": "Weisheim Enrique Carlos E."
       },
       {
        "puesto": 8,
        "mandil": "8",
        "caballo": "El Sinsacate",
-       "jockey": "Cardozo Diego Nicolás"
+       "jockey": "Cardozo Diego Nicolas"
       },
       {
        "puesto": 9,
        "mandil": "3",
-       "caballo": "Norge (Brz)",
-       "jockey": "La Palma Martín Antonio"
+       "caballo": "Norge (brz)",
+       "jockey": "La Palma Martin Antonio"
       },
       {
        "puesto": 10,
        "mandil": "4",
        "caballo": "Arenalejo",
-       "jockey": "Acuña Leo Nicolás"
+       "jockey": "Acuña Leo Nicolas"
       }
      ],
      "dividendos": [
